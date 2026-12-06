@@ -1,0 +1,4 @@
+finanzas/estados-de-cuenta/*
+!finanzas/estados-de-cuenta/.gitkeep
+.env*
+.DS_Store
